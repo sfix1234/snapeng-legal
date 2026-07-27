@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SnapEng プライバシーポリシー</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 24px 20px 60px;
+    line-height: 1.9; color: #1A231E; background: #F8FAF7;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #E8EDE9; background: #141815; }
+    h1, h2 { color: #7BCBA4 !important; }
+    section { background: #1D231F !important; border-color: #2A322C !important; }
+  }
+  h1 { color: #0E8A5F; font-size: 24px; }
+  h2 { color: #0A6144; font-size: 17px; margin-top: 0; }
+  section {
+    background: #fff; border: 1px solid #EAEFEA; border-radius: 14px;
+    padding: 18px 20px; margin: 16px 0;
+  }
+  .updated { font-size: 12px; opacity: .6; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<h1>SnapEng プライバシーポリシー</h1>
+<p class="updated">最終更新日: 2026年7月27日</p>
+
+<p>SnapEng(以下「本アプリ」)は、あなたが日常で入力した日本語の文章を英会話教材に変える学習アプリです。本ポリシーでは、本アプリが扱うデータと、その保存先・利用目的を説明します。</p>
+
+<section>
+<h2>1. 収集・保存するデータ</h2>
+<ul>
+<li><strong>キーボードで入力した文章</strong> — 本アプリのカスタムキーボードで送信した日本語の文章を、教材候補としてあなたの端末内に保存します。パスワードらしき文字列・URL・電話番号・住所・短い相槌などは自動で除外され、保存されません。教材にするかどうかは、あなたがアプリ内で1文ずつ承認します。</li>
+<li><strong>発音チェックの音声</strong> — 発音チェック機能で録音した音声と採点結果は、<strong>あなたが明示的に同意した場合のみ</strong>保存され、第4条の研究・開発目的で利用されます。同意しなくても発音チェック機能は利用できます。</li>
+<li><strong>学習記録</strong> — 練習回数・スコア・連続日数などの学習データを端末内に保存します。</li>
+</ul>
+</section>
+
+<section>
+<h2>2. データの保存先</h2>
+<p>上記のデータは、原則として<strong>あなたの端末内(およびiOSのApp Group共有領域)</strong>に保存されます。発音データについてのみ、あなたが研究利用に同意した場合に限り、第4条のとおり研究用サーバーへ送信されることがあります。それ以外のデータが開発者のサーバーへ送信・保存されることはありません。</p>
+</section>
+
+<section>
+<h2>3. 外部サービスへの送信</h2>
+<p>次の場合に限り、機能の提供に必要な最小限のデータを外部APIへ送信します。</p>
+<ul>
+<li><strong>英語変換(Anthropic Claude API)</strong> — あなたが教材として承認した文章は、英訳生成のために開発者の中継サーバー(Supabase)を経由してAnthropic社のAPIへ送信されます。中継サーバーは文章を保存せず、変換のためだけに転送します。送信された文章はAnthropic社のAPI利用規約に基づいて処理されます。</li>
+<li><strong>発音記号の取得(dictionaryapi.dev)</strong> — 単語の発音記号を取得するため、英単語(単語そのもののみ)を無料辞書APIへ送信することがあります。</li>
+<li><strong>音声認識(Apple)</strong> — 発音チェックはAppleの音声認識(SFSpeechRecognizer)を使用します。対応端末では端末内で完結し、音声が外部へ送信されない構成を優先しています。</li>
+</ul>
+</section>
+
+<section>
+<h2>4. 発音データの研究・開発利用</h2>
+<p>本アプリは、初回起動時にあなたが<strong>明示的に同意した場合に限り</strong>、発音チェックの録音・採点結果を次の目的で利用します。</p>
+<ul>
+<li>日本人が間違えやすい発音の研究・分析</li>
+<li>発音改善AIの学習データとしての利用</li>
+<li>発音教材・サービスの開発および改善(<strong>商用利用を含みます</strong>)</li>
+<li>上記のための、研究用サーバーへの送信(送信機能の提供開始後)</li>
+</ul>
+<p>発音データは端末内で生成された<strong>匿名のランダムID</strong>にのみ紐づけられ、名前・連絡先・アカウントなど個人を特定する情報とは結び付けられません。同意しなくても、発音チェックを含むすべての機能を利用できます。同意・撤回の履歴は日時つきで記録され、設定画面からいつでも撤回でき、保存済みデータも削除できます。</p>
+</section>
+
+<section>
+<h2>5. トラッキング・広告・第三者提供</h2>
+<ul>
+<li>広告表示、行動トラッキング、アクセス解析は行っていません。</li>
+<li>あなたのデータを第三者に販売・提供することはありません。</li>
+</ul>
+</section>
+
+<section>
+<h2>6. データの削除</h2>
+<p>アプリ内の設定画面から、保存されたフレーズ・録音データをいつでも削除できます。アプリを削除すると、端末内のすべてのデータが削除されます。</p>
+</section>
+
+<section>
+<h2>7. お問い合わせ</h2>
+<p>本ポリシーに関するご質問は、以下までご連絡ください。<br>
+メール: ytaishu07@gmail.com</p>
+</section>
+
+<p class="updated">本ポリシーは予告なく改定されることがあります。重要な変更がある場合は、アプリ内でお知らせします。</p>
+</body>
+</html>
